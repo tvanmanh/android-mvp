@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="@dimen/d16_dp"
+    android:background="@color/colorPrimary"
+    android:orientation="vertical"
+    tools:context=".presentation.activity.auth.signIn.SignInActivity">
+
+    <TextView
+        android:textSize="@dimen/d20_sp"
+        android:fontFamily="@font/lato_bold"
+        android:textColor="@color/white"
+        android:layout_marginTop="@dimen/d75_dp"
+        android:layout_gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MVP"
+        />
+
+    <com.example.mvp.android.presentation.widget.InputTextCT
+        android:id="@+id/edtEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/d75_dp"
+        app:hint="Enter your Email"
+        app:title="Email"
+        app:type="EMAIL_INPUT"
+        app:returnAction="NEXT"
+        tools:visibility="visible" />
+
+    <com.example.mvp.android.presentation.widget.InputTextCT
+        android:id="@+id/edtPwd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/d20_dp"
+        app:hint="Enter your password"
+        app:title="Password"
+        app:type="PASSWORD_ACTION"
+        app:returnAction="DONE"
+        tools:visibility="visible" />
+
+    <com.example.mvp.android.presentation.widget.InputTextCT
+        android:id="@+id/edtConfirmedPwd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/d20_dp"
+        app:hint="Confirm your password"
+        app:title="Confirm Password"
+        app:type="PASSWORD_ACTION"
+        app:returnAction="DONE"
+        tools:visibility="visible" />
+
+    <com.example.mvp.android.presentation.widget.ButtonCT
+        android:id="@+id/btnSignUp"
+        android:layout_marginTop="@dimen/d25_dp"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/d44_dp"
+        android:text="SIGN UP"
+        />
+
+</LinearLayout>
